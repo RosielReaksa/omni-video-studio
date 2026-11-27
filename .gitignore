@@ -1,0 +1,25 @@
+# generated video projects
+node_modules/
+out/
+public/audio/
+public/media/
+*.mp4
+*.mov
+*.wav
+*.mp3
+cuts.json
+manifest.json
+timing.json
+dialogue_*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# tooling
+.DS_Store
+.env
+.env.*
+*.zip
